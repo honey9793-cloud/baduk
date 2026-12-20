@@ -1,5 +1,5 @@
 /* Honey의 바둑공부 - 오프라인 캐시 */
-var CACHE = 'baduk-v1.00-r2';
+var CACHE = 'baduk-v1.00-r3';
 var FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   './tf.min.js', './tf-backend-wasm.min.js', './tfjs-backend-wasm.wasm', './tfjs-backend-wasm-simd.wasm',
   './tfjs-backend-wasm-threaded-simd.wasm', './katanet.min.js', './honey-net.bin.gz'
