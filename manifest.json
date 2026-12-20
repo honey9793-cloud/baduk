@@ -1,6 +1,6 @@
 {
   "name": "Honey의 바둑공부",
-  "short_name": "바둑공부",
+  "short_name": "Honey바둑",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
